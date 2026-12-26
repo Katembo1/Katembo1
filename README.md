@@ -1,16 +1,16 @@
-## Hi there 👋
+# Japhet Simeon
 
-<!--
-**Katembo1/Katembo1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science · Software Engineering · AI/ML
 
-Here are some ideas to get you started:
+> Building tech that works in the real world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build practical software solutions, from full-stack applications to AI-powered systems. My interests include software development, machine learning, computer vision, and networking.
+
+### Technologies
+
+Python · PHP · JavaScript · Databases · Computer Vision · Machine Learning
+
+### Find me online
+
+- [Portfolio](https://laxt.me)
+- [GitHub](https://github.com/Katembo1)
